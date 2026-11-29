@@ -1,0 +1,79 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+body {
+    display: flex;
+    background-color: brown;
+    padding: 20px;
+    justify-content: center;
+    text-align: justify;
+}
+
+h1 {
+    font-family: "Imperial Script", cursive;
+    font-weight: 100;
+    font-size: 50px;
+    color: aliceblue;
+}
+
+footer {
+    position: absolute;
+    top: 100%;
+}
+
+.vid1, .vid2 {
+    top: 10%;
+    height: 50vh;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 100;
+
+    animation: hero linear 1s;
+}
+
+.vid1 {
+    left: 50%;
+    rotate: 20deg;
+}
+.vid2 {
+    left: 20%;
+    rotate: -20deg;
+}
+
+@keyframes hero {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+
+}
+
+.block {
+    animation: appear ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+}
+
+#card {
+    position: absolute;
+    top: 90%;
+    background-color: navajowhite;
+    padding: 20px;
+    border-radius: 20px;
+}
