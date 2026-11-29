@@ -5,6 +5,7 @@
 
 body {
     display: flex;
+    flex-direction: column;
     background-color: brown;
     padding: 20px;
     justify-content: center;
@@ -16,6 +17,7 @@ h1 {
     font-weight: 100;
     font-size: 50px;
     color: aliceblue;
+    text-align: center;
 }
 
 footer {
@@ -71,8 +73,7 @@ footer {
 }
 
 #card {
-    position: absolute;
-    top: 90%;
+    margin-top: 150%;
     background-color: navajowhite;
     padding: 20px;
     border-radius: 20px;
