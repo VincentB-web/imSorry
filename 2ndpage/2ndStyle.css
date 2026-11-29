@@ -1,13 +1,15 @@
+
+
 * {
     padding: 0%;
     margin: 0%;
+    font-family: "Chewy", system-ui;
 }
 
 body {
     display: flex;
     flex-direction: column;
     background-color: brown;
-    padding: 20px;
     justify-content: center;
     text-align: justify;
 }
@@ -18,6 +20,10 @@ h1 {
     font-size: 50px;
     color: aliceblue;
     text-align: center;
+}
+
+p {
+    font-weight: 100;
 }
 
 img {
@@ -38,20 +44,33 @@ footer {
     position: absolute;
     z-index: 100;
 
-    animation: hero linear 1s;
+    animation: hero ease-in-out 1s;
 }
 
 .vid1 {
+    animation: appearfromright ease-out 1s;
     left: 46%;
     rotate: 20deg;
 }
 .vid2 {
+    animation: appearfromleft ease-out 1s;
     left: 20%;
     rotate: -20deg;
 }
 
 .vLock {
     height: 20vh;
+}
+
+@keyframes appearfromleft {
+    from {
+        transform: translateX(-80%) rotate(20deg);
+    }
+}
+@keyframes appearfromright {
+    from {
+        transform: translateX(80%) rotate(-20deg);
+    }
 }
 
 @keyframes hero {
@@ -80,6 +99,10 @@ footer {
     animation: appear ease-in-out;
     animation-timeline: view();
     animation-range: entry 0 cover 40%;
+}
+
+#card, #album, #videos {
+    margin: 20px;
 }
 
 #card {
