@@ -20,6 +20,12 @@ h1 {
     text-align: center;
 }
 
+img {
+    height: 40vh;
+    width: auto;
+    border-radius: 50px;
+}
+
 footer {
     position: absolute;
     top: 100%;
@@ -36,7 +42,7 @@ footer {
 }
 
 .vid1 {
-    left: 53%;
+    left: 48%;
     rotate: 20deg;
 }
 .vid2 {
@@ -77,4 +83,12 @@ footer {
     background-color: navajowhite;
     padding: 20px;
     border-radius: 20px;
+}
+
+#album {
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
 }
