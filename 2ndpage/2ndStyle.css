@@ -50,6 +50,10 @@ footer {
     rotate: -20deg;
 }
 
+.vLock {
+    height: 20vh;
+}
+
 @keyframes hero {
     from {
         opacity: 0;
@@ -91,4 +95,9 @@ footer {
     gap: 10px;
     flex-direction: row;
     flex-wrap: wrap;
+}
+
+#videos {
+    display: flex;
+    flex-direction: column;
 }
